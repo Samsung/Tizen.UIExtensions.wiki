@@ -12,7 +12,7 @@
 
 ![graphicsView](https://user-images.githubusercontent.com/1029155/124566129-baba9380-de7d-11eb-9fb1-05c4a1fb2071.gif)
 
-### 미 구현된 기능
+### 구현이 필요한 Feature
  * Control State (Enable/Disable/Focused/Selected)에 따른 Looks 변경 ❌
  * Key이벤트 처리 및 Focus관리 ❌
  * Accessibility ❌

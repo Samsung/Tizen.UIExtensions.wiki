@@ -1,5 +1,9 @@
 ## GraphicsView
- * [Maui.Graphics.Controls](https://github.com/dotnet/Microsoft.Maui.Graphics.Controls/tree/xamarin-forms/src/GraphicsControls/Controls)의 구현 코드를 활용한 Vector drawing 방식의 Controls
+ * [Maui.Graphics.Controls](https://github.com/dotnet/Microsoft.Maui.Graphics.Controls/tree/xamarin-forms/src/GraphicsControls/Controls)의 구현 코드를 활용한 Drawn Controls. 
+    * The controls are drawn getting a pixel perfect option to adjust in the same way on all the platforms.
+    * 현재는 Material Design으로 구현되어있음.
+    * Entry/Editor와 같이 플랫폼 기능을 사용해야 하는 Control은 내부적으로 native control을 사용하고 Look & feel만 그리는 하이브리브 방식을 지원.
+
 ### 구현된 View
  * ActivityIndicator
  * Button
@@ -22,7 +26,7 @@
     * Color변경은 가능하지만, Shape를 변경하는 정도의 Customize는 View에 대한 전체 Drawing코드를 작성해야 하는 수준으로 작업량이 많아짐
 
 ### 이슈
- * 초기 랜더링 지연 발생
+ * 초기 랜더링 지연 발생 (NUI only)
 
 ![render-issue2](https://user-images.githubusercontent.com/1029155/124567364-e5f1b280-de7e-11eb-8cb9-3a56fff8ac48.gif)
 
